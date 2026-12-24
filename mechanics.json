@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "values": [
+    { "name": "Internal drawing coordinates", "group": "canvas", "value": "SVG pixels", "source": "src/App.tsx" },
+    { "name": "Physical distance conversion", "group": "measurement", "value": "SVG length / pixels per active unit", "source": "src/App.tsx" },
+    { "name": "Centimeters per meter", "group": "measurement", "value": 100, "unit": "cm/m", "source": "src/geometry.ts; 100.0 native conversion constant at 0x1811acd40 in function 0x18008f340 (native unit mapping unknown)" },
+    { "name": "Centimeters per inch", "group": "measurement", "value": 2.54, "unit": "cm/in", "source": "src/geometry.ts" },
+    { "name": "Centimeters per foot", "group": "measurement", "value": 30.48, "unit": "cm/ft", "source": "src/geometry.ts" },
+    { "name": "Native conversion rule for encoded unit 0x21", "group": "measurement", "value": "input / 100.0; encoded unit label unresolved", "source": "function 0x18008f340; data 0x1811acd40" },
+    { "name": "Page-setup numeric comparison threshold", "group": "measurement", "value": 0.000000001, "unit": "unitless", "source": "function 0x18042f610; data 0x1811acd38" },
+    { "name": "Page-scale cell identifiers", "group": "canvas", "value": "PageScale, DrawingScale, DrawingScaleType, visPageScale, visPageDrawingScale; no scale formula/default recovered", "source": "function 0x180d55ff4; data strings 0x1810f3210, 0x1810f3228, 0x1810f3358" },
+    { "name": "Ruler-unit settings", "group": "measurement", "value": "RulerUnitIndex; CPageSetupProperties:ApplyMeasurementUnits; absolute field-difference threshold <= 1e-9 before conversion", "source": "function 0x18042f610; threshold data 0x1811acd38; converter 0x18008f340" },
+    { "name": "Native snap categories", "group": "editing", "value": "grid, ruler subdivisions, alignment box, extensions, intersections, guides, handles, vertices, connection points, geometry; glue has separate options", "source": "function 0x180c66ae4" },
+    { "name": "Bézier geometry cell names", "group": "connectors", "value": "GeomQuadBezierPt, GeomCubBezierPt1, GeomCubBezierPt2; no arc-length rule recovered", "source": "function 0x180baad70; wrapper 0x180baee30" },
+    { "name": "Default unit", "group": "measurement", "value": "m", "estimated": true },
+    { "name": "Default scale", "group": "canvas", "value": 10, "unit": "px/m", "estimated": true },
+    { "name": "Scale conversion", "group": "canvas", "value": "pixelsPerUnit = pixelsPerCm * centimetersPerUnit", "source": "src/App.tsx" },
+    { "name": "Default grid step", "group": "canvas", "value": 200, "unit": "cm", "estimated": true },
+    { "name": "Grid spacing and snap", "group": "canvas", "value": "gridStepCm * pixelsPerCm SVG pixels", "source": "src/App.tsx" },
+    { "name": "Ruler tick spacing", "group": "canvas", "value": "1-2-5 nice steps targeting 72 screen pixels at current zoom", "source": "src/geometry.ts and src/App.tsx" },
+    { "name": "Orthogonal routing", "group": "connectors", "value": "Manhattan A* around rotated shape bounds; 18 px clearance, 12 px bend penalty", "source": "src/geometry.ts; app-specific, not recovered from Visio" },
+    { "name": "Bezier arc length", "group": "connectors", "value": "Adaptive 8-point Gauss-Legendre quadrature; relative tolerance 1e-9; depth limit 16", "source": "src/geometry.ts; app-specific, not recovered from Visio" },
+    { "name": "Default rulers and grid", "group": "canvas", "value": true, "estimated": true },
+    { "name": "Default grid/object/connection snapping", "group": "editing", "value": true, "estimated": true },
+    { "name": "Default canvas measurements", "group": "connectors", "value": true, "estimated": true },
+    { "name": "Canvas page width", "group": "canvas", "value": 1120, "unit": "px", "estimated": true },
+    { "name": "Canvas page height", "group": "canvas", "value": 760, "unit": "px", "estimated": true },
+    { "name": "Initial canvas zoom", "group": "canvas", "value": 0.74, "unit": "x", "estimated": true }
+  ]
+}
