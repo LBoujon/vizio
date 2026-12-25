@@ -1,4 +1,4 @@
-# Trama — Editor de diagramas y recorridos open-source
+# Vizio — Editor de diagramas y recorridos open-source
 
 Editor de diagramas técnicos y recorridos ecuestres a escala (React + TypeScript + Vite + SVG) inspirado en Microsoft Visio.
 
